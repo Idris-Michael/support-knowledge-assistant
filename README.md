@@ -1,6 +1,8 @@
 # support-knowledge-assistant
 
-[![CI](https://github.com/Idris-Michael/support-knowledge-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/Idris-Michael/support-knowledge-assistant/actions/workflows/ci.yml)
+[![CI](https://github.com/Idris-Michael/support-knowledge-assistant/actions/workflows/ci.yml/badge.svg)](https://github.com/Idris-Michael/support-knowledge-assistant/actions/workflows/ci.yml) ![Ecosystem: Enterprise (Bedrock / Azure / Copilot)](https://img.shields.io/badge/ecosystem-Enterprise%20%28Bedrock%20%2F%20Azure%20%2F%20Copilot%29-232F3E)
+
+> **Sandbox mode:** Yes. `LLM_MODE=offline` needs no model; the Azure AI Search and Bedrock Knowledge Bases retrievers are tested with mocks.
 
 A support assistant that answers from the PostgreSQL 18 manual and a support desk's internal notes.
 Every sentence is cited to the section it came from, it says so when the documents do not cover a
